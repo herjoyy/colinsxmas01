@@ -1,0 +1,6 @@
+Natural Earth ne_50m_land, 1:50m, public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson
+Crop: 140E–155E, 25S–48S. Equirectangular projection.
+Pixel transform in map.js: x=(lon-140)*30; y=(-25-lat)*30.
+Build script: work/build_map.py in workspace.
